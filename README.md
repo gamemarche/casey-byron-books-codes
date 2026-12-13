@@ -10,10 +10,10 @@ The example code, practice data, and project files for each book in the series, 
 | *I Want to Run My Cafe with an App, Too* | `cb-004-i-want-to-run-my-cafe-with-an-app-too/` | `README.md`, `codes/` |
 | *I Want to Build My Own AI Harness, Too* | `cb-005-i-want-to-build-my-own-ai-harness-too/` | `README.md`, `codes/` (the code bundle) and `kit/` (the kit download) |
 
-## 📖 Get the Books
+## Get the Books
 
-This repository contains the companion code, prompts, and project files for the books:
-You can purchase the full eBooks on your preferred platform: **Google Play Books** | **Apple Books** | **Amazon** *(Available Soon)*
+The full eBooks in the **Casey Byron** series are available on your preferred platform:
+**Google Play Books** | **Apple Books** | **Amazon** *(Available Soon)*
 
 ## How to download
 
